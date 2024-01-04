@@ -21,7 +21,7 @@ Dans une approche exploratoire, nous chercherons à élaborer un modèle du cham
 ### Phase exploratoire
 [Liste des prix Nobel Wikipedia](https://fr.m.wikipedia.org/wiki/Prix_Nobel_de_littérature)
 
-Catalogue des informations pertinentes
+[Catalogue des informations pertinentes](https://github.com/Emeilluv/Prix_Nobel/blob/main/Catalogue%20des%20informations)
 
 ### Création de la base de données dédiée aux lauréats
 Commentaire du modèle conceptuel
