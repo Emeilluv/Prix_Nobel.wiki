@@ -1,7 +1,7 @@
 # Catalogue des informations
 Ce catalogue contient une liste de classes d'objets, ainsi que de leurs propriétés et relations.
 
-Pour les individus ou les instituions voir les exemples dans [ce fichier](xxx).
+Pour les individus ou les instituions voir les exemples dans [ce fichier](xxx). **Ficher à créer/insérer**
 
 Dans ce fichier:
 
