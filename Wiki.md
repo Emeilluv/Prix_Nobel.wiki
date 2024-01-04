@@ -1,4 +1,4 @@
-# Étude des Lauréats des Prix Nobel de Littérature
+# Champ des Lauréats des Prix Nobel de Littérature
 
 Ce projet vise à explorer l'histoire des lauréats des Prix Nobel de Littérature, mettant l'accent sur l'évolution des conceptions littéraires et l'influence des contextes géographiques, éducatifs et sociaux sur la reconnaissance des écrivains distingués. L'objectif est de comprendre la dynamique du champ littéraire, en examinant la position des auteurs, leurs affiliations institutionnelles, et l'évolution de cette structure au fil du temps.
 
