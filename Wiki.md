@@ -20,6 +20,7 @@ Dans une approche exploratoire, nous chercherons à élaborer un modèle du cham
 ## Système d'information sur les lauréats
 ### Phase exploratoire
 [Liste des prix Nobel Wikipedia](https://fr.m.wikipedia.org/wiki/Prix_Nobel_de_littérature)
+
 Catalogue des informations pertinentes
 
 ### Création de la base de données dédiée aux lauréats
