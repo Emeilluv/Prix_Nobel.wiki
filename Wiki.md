@@ -9,13 +9,13 @@ Dans une approche exploratoire, nous chercherons à élaborer un modèle du cham
 ## Questions de recherche
 
 - Origines géographiques et familiales des lauréats
+- Genre
 - Formation littéraire
-- Parcours éducatifs
-- Autres occupations successives
+- Parcours académique 
+- Profession
 - Activités en dehors de l'écriture
-- Publications majeures
+- Langue maternelle et langue d'écriture
 - Appartenance à des institutions littéraires
-- Correspondances littéraires
 
 ## Système d'information sur les lauréats
 ### Phase exploratoire
@@ -38,6 +38,6 @@ Utilisation de DBpedia pour enrichir nos connaissances
 Importation et visualisation des données de DBpedia
 
 
-Ce projet a pour but d’étudier les différentes corrélations qui peuvent exister entre les prix Nobel de littérature. Nous nous concentrerons sur des propriétés comme le genre, leur langue maternelle ou encore l'âge auquel ils reçoivent le prix Nobel. Nous nous intéresserons aussi à la question de la géographie, à savoir s'il y a une corrélation entre un pays de naissance, une nationalité, une langue maternelle ou une langue d'écriture et le prix Nobel. Comme dernier chapitre, nous analyserons des critères d'éducation et de classe comme le niveau d'éducation, le niveau d'éducation des parents, ainsi que la profession occupée. 
+Ce projet a pour but d’étudier les différentes corrélations qui peuvent exister entre les prix Nobel de littérature. Nous nous concentrerons sur des propriétés comme le genre, leur langue maternelle ou encore l'âge auquel ils reçoivent le prix Nobel.
 
 Pour mener a bien ces taches, nous utiliser la [Liste des prix Nobel Wikipedia](https://fr.m.wikipedia.org/wiki/Prix_Nobel_de_littérature).
