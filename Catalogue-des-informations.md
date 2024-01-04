@@ -18,8 +18,12 @@ Est-ce que toutes les propriétés sont stables? Peuvent-elle être communes pou
 ### Personne
 
 - nom
+- prénom
+- genre
 - date de naissance
 - lieu de naissance
+- langue d'écriture **???**
+- formation 
 
 ### Organisation
 
