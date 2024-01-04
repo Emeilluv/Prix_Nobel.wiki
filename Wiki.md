@@ -19,7 +19,7 @@ Dans une approche exploratoire, nous chercherons à élaborer un modèle du cham
 
 ## Système d'information sur les lauréats
 ### Phase exploratoire
-Listes des Lauréats des Prix Nobel de Littérature
+[Liste des prix Nobel Wikipedia](https://fr.m.wikipedia.org/wiki/Prix_Nobel_de_littérature)
 Catalogue des informations pertinentes
 
 ### Création de la base de données dédiée aux lauréats
@@ -39,5 +39,3 @@ Importation et visualisation des données de DBpedia
 
 
 Ce projet a pour but d’étudier les différentes corrélations qui peuvent exister entre les prix Nobel de littérature. Nous nous concentrerons sur des propriétés comme le genre, leur langue maternelle ou encore l'âge auquel ils reçoivent le prix Nobel.
-
-Pour mener a bien ces taches, nous utiliser la [Liste des prix Nobel Wikipedia](https://fr.m.wikipedia.org/wiki/Prix_Nobel_de_littérature).
