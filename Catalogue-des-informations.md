@@ -17,31 +17,31 @@ Est-ce que toutes les propriétés sont stables? Peuvent-elle être communes pou
 
 ### Personne
 
-nom
-date de naissance
-lieu de naissance
+- nom
+- date de naissance
+- lieu de naissance
 
 ### Organisation
 
-nom
-type
-siège
-fondation
+- nom
+- type
+- siège
+- fondation
 
 ### Lieu
 
-nom
-type
-coordonnées géographiques
+- nom
+- type
+- coordonnées géographiques
 
 ### Oeuvre
 
 
 ## Relations entre objets
 
-personne est née dans lieu
-personne est enfant de personne
-personne est élève de personne
-personne est membre de organisation
-oeuvre a pour auteur personne
-oeuvre a lieu de publication
+- personne est née dans lieu
+- personne est enfant de personne
+- personne est élève de personne
+- personne est membre de organisation
+- oeuvre a pour auteur personne
+- oeuvre a lieu de publication
