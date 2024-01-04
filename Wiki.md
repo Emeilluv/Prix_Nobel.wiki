@@ -8,14 +8,15 @@ Dans une approche exploratoire, nous chercherons à élaborer un modèle du cham
 
 ## Questions de recherche
 
-Origines géographiques et familiales des lauréats
-Formation littéraire
-Parcours éducatifs
-Autres occupations successives
-Activités en dehors de l'écriture
-Publications majeures
-Appartenance à des institutions littéraires
-Correspondances littéraires
+- Origines géographiques et familiales des lauréats
+- Formation littéraire
+- Parcours éducatifs
+- Autres occupations successives
+- Activités en dehors de l'écriture
+- Publications majeures
+- Appartenance à des institutions littéraires
+- Correspondances littéraires
+
 ## Système d'information sur les lauréats
 ### Phase exploratoire
 Listes des Lauréats des Prix Nobel de Littérature
