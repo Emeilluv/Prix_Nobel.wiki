@@ -22,8 +22,9 @@ Est-ce que toutes les propriétés sont stables? Peuvent-elle être communes pou
 - genre
 - date de naissance
 - lieu de naissance
-- langue d'écriture **???**
-- formation 
+- nationalité
+- langue d'écriture 
+- année d'obtention du Prix Nobel
 
 ### Organisation
 
