@@ -16,21 +16,18 @@ Activités en dehors de l'écriture
 Publications majeures
 Appartenance à des institutions littéraires
 Correspondances littéraires
-Système d'information sur les lauréats
-Phase exploratoire
-
+## Système d'information sur les lauréats
+### Phase exploratoire
 Listes des Lauréats des Prix Nobel de Littérature
 Catalogue des informations pertinentes
-Création de la base de données dédiée aux lauréats
+
+### Création de la base de données dédiée aux lauréats
 Commentaire du modèle conceptuel
-
 Nous élaborerons un modèle conceptuel pour représenter la structure du champ littéraire des Prix Nobel. Ce modèle guidera la création d'une base de données robuste et permettra une exploration approfondie des relations entre les lauréats.
-
 Modèle logique ou relationnel
-
 Développement d'un modèle logique ou relationnel basé sur le modèle conceptuel, permettant une gestion efficace des données.
 
-Récupération et analyse de données existantes
+### Récupération et analyse de données existantes
 
 Exploration de sources de données existantes
 Analyse de bases de données littéraires
