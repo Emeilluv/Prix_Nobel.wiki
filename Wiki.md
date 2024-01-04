@@ -4,7 +4,7 @@ Ce projet vise à explorer l'histoire des lauréats des Prix Nobel de Littératu
 
 ## Problématique
 
-Dans une approche exploratoire, nous chercherons à élaborer un modèle du champ littéraire (inspiré de la notion de champ de Pierre Bourdieu). Cela implique de représenter de manière simplifiée les relations entre les lauréats, leurs affiliations institutionnelles, ainsi que l'évolution de cette structure dans le temps.
+Dans une approche exploratoire, nous chercherons à élaborer un modèle du champ littéraire. Cela implique de représenter de manière simplifiée les relations entre les lauréats, leurs affiliations institutionnelles, ainsi que l'évolution de cette structure dans le temps.
 
 ## Questions de recherche
 
