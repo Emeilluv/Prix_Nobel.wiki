@@ -15,29 +15,29 @@ Questions:
 
 Est-ce que toutes les propriétés sont stables? Peuvent-elle être communes pour l'ensemble de la population?
 
-###Personne
+### Personne
 
 nom
 date de naissance
 lieu de naissance
 
-###Organisation
+### Organisation
 
 nom
 type
 siège
 fondation
 
-###Lieu
+### Lieu
 
 nom
 type
 coordonnées géographiques
 
-###Oeuvre
+### Oeuvre
 
 
-##Relations entre objets
+## Relations entre objets
 
 personne est née dans lieu
 personne est enfant de personne
