@@ -10,7 +10,7 @@ Nom, **notice**, le genre, éventuellement la date de mort. Il s'agit d'une clas
 
 # Activité
 
-Un métier ou tout autre type d'occupation. Il s'agit d'une classe objet.
+Un métier, une fonction, une place ou tout autre type d'activités exercée par une personne. Il s'agit d'une classe objet.
 
 ## Propriétés
 
