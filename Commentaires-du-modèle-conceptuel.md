@@ -1,9 +1,10 @@
 Cette page contient les explications pour comprendre le [modèle conceptuel] (Fichier à insérer) 
-#Person
+
+# Person
 
 Tout être humain.
 
-Propriétés
+## Propriétés
 
 Nom standard, notice, le genre, éventuellement la date de mort. Il s'agit d'une classe objet (persistent item)
 
