@@ -23,6 +23,9 @@ Dans une approche exploratoire, nous chercherons à élaborer un modèle du cham
 
 [Catalogue des informations](https://github.com/Emeilluv/Prix_Nobel/wiki/Catalogue-des-informations)
 
+
+[Modèle logique](https://github.com/Emeilluv/Prix_Nobel/wiki/Modèle-logique)
+
 ### Création de la base de données dédiée aux lauréats
 Commentaire du modèle conceptuel
 Nous élaborerons un modèle conceptuel pour représenter la structure du champ littéraire des Prix Nobel. Ce modèle guidera la création d'une base de données robuste et permettra une exploration approfondie des relations entre les lauréats.
