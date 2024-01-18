@@ -16,4 +16,4 @@ Le modèle logique ici présenté est la transcription sous forme relationnelle 
 
 **langue**(pk_langue, nom, notes, fk_lieu)
 
-**naissance**(pk_naissance, date, fK_lieu, fk_personne (père), fk_personne (mère), fk_personne (enfant))
+**naissance**(pk_naissance, date, fk_lieu, fk_personne (père), fk_personne (mère), fk_personne (enfant))
