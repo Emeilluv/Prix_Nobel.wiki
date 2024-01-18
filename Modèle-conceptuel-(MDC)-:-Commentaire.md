@@ -1,4 +1,4 @@
-Le [modèle conceptuel](à compléter) décrit le champ des lauréats du prix Nobel de littérature et offre une représentation organisée et visuelle de ce domaine, mettant en lumière divers aspects, des caractéristiques individuelles des écrivains des organisations, en passant par les influences familliales et professionnelles.
+Le [modèle conceptuel](https://github.com/Emeilluv/Prix_Nobel/blob/main/MCD_to_database_prix_nobel.drawio) décrit le champ des lauréats du prix Nobel de littérature et offre une représentation organisée et visuelle de ce domaine, mettant en lumière divers aspects, des caractéristiques individuelles des écrivains des organisations, en passant par les influences familliales et professionnelles.
 
 Le modèle classe les objets en deux groupes principaux : Persistent Items (PI) et Temporal Entities (TE). Les Persistent Items représentent des entités constantes dans le temps, tandis que les Temporal Entities capturent des entités sujettes à des changements au fil du temps.
 
