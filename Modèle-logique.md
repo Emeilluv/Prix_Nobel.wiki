@@ -8,7 +8,7 @@ Le modèle logique ici présenté est la transcription sous forme relationnelle 
 
 **type de lieu**(pk_type_de_lieu, nom, definition)
 
-**pursuit**(pk_pursuit, etiquette, date_de_debut, date_de_fin, fk_personne, fk_prix_litteraire, fk_organisation, fk_activite, fk_langue)
+**pursuit**(pk_pursuit, date_de_debut, date_de_fin, fk_personne, fk_prix_litteraire, fk_organisation, fk_activite, fk_langue)
 
 **organisation**(pk_organisation, nom, definition, fk_type_d_organisation, fk_lieu)
 
