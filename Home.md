@@ -23,6 +23,7 @@ Dans une approche exploratoire, nous chercherons à élaborer un modèle du cham
 
 [Catalogue des informations](https://github.com/Emeilluv/Prix_Nobel/wiki/Catalogue-des-informations)
 
+[Modèle conceptuel (MDC)](https://github.com/Emeilluv/Prix_Nobel/wiki/Modèle-conceptuel-(MDC)-:-Commentaire)
 
 [Modèle logique](https://github.com/Emeilluv/Prix_Nobel/wiki/Modèle-logique)
 
