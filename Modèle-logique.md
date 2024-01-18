@@ -2,7 +2,7 @@ Le modèle logique ici présenté est la transcription sous forme relationnelle 
 
 **personne**(pk_personne, nom, prenom, sexe, notes)
 
-**activite**(pk_activite, definition, notes)
+**activite**(pk_activite, nom, definition, notes)
 
 
 **lieu**(pk_lieu, nom, definition, longitude, latitude, fk_type_de_lieu)
