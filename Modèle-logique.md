@@ -1,4 +1,5 @@
 Le modèle logique ici présenté est la transcription sous forme relationnelle du modèle conceptuel. 
+
 **activite**(pk_activite, étiquette, definition,notes, metadata_importee, uri_original)
 
 **lieu**(pk_lieu, nom, definition, longitude, latitude, fk_type_de_lieu)
